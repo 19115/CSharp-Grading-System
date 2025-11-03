@@ -1,0 +1,14 @@
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.exe
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.deps.json
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.runtimeconfig.json
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.dll
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\bin\Debug\net9.0\MyConsoleApp.pdb
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.AssemblyInfo.cs
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.dll
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\refint\MyConsoleApp.dll
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.pdb
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\MyConsoleApp.genruntimeconfig.cache
+C:\Users\PC\Desktop\C#_Works\MyConsoleApp\obj\Debug\net9.0\ref\MyConsoleApp.dll
